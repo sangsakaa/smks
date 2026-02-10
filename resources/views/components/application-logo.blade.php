@@ -1,0 +1,1 @@
+<img src="/img/image.png" alt="Logo Sekolah" class="h-10 w-10 rounded-full object-cover">
